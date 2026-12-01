@@ -1,0 +1,32 @@
+2026-12-01 21:46:59,600 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:46:59,614 supervisor -> booking (User is a customer requesting tickets, needs booking handling.)
+2026-12-01 21:47:00,134 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:47:01,765 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:47:01,769 booking: details=None
+2026-12-01 21:47:01,771 supervisor -> FINISH (customer answered)
+2026-12-01 21:49:15,986 supervisor -> booking (customer is answering a pending booking question)
+2026-12-01 21:49:18,775 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:49:19,622 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:49:20,730 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:49:20,733 booking: details=None
+2026-12-01 21:49:20,735 supervisor -> FINISH (customer answered)
+2026-12-01 21:49:44,454 supervisor -> booking (customer is answering a pending booking question)
+2026-12-01 21:49:45,201 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:49:46,035 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:49:46,726 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:49:46,730 booking: details=None
+2026-12-01 21:49:46,732 supervisor -> FINISH (customer answered)
+2026-12-01 21:50:03,463 supervisor -> booking (customer is answering a pending booking question)
+2026-12-01 21:50:04,240 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:50:04,971 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:50:05,622 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:50:07,812 HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 21:50:07,816 booking: details={'name': 'Surekha', 'movie': 'Interstellar', 'seats': 2, 'date': '31 Dec', 'showtime': '2:30 PM', 'ticket_type': 'vip', 'total': 1000}
+2026-12-01 21:50:07,818 supervisor -> operations (complete booking awaiting manager approval)
+2026-12-01 21:50:14,094 manager_approval: approved=True
+2026-12-01 21:50:14,099 operations: saved and issued ticket for Rs 1000
+2026-12-01 21:50:14,100 supervisor -> FINISH (booking handled)
+2026-12-01 21:51:15,918 supervisor -> FINISH (booking handled)
+2026-12-01 21:51:47,173 supervisor -> FINISH (booking handled)
+2026-12-01 21:54:25,325 supervisor -> FINISH (booking handled)
+2026-12-01 21:55:45,690 supervisor -> FINISH (booking handled)
